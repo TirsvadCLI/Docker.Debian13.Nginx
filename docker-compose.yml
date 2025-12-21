@@ -1,0 +1,9 @@
+services:
+  tirsvad-cli:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tirsvad/tirsvadcli_debian13_nginx:latest
+    container_name: tirsvadcli_debian13_nginx
+    tty: true
+    stdin_open: true
