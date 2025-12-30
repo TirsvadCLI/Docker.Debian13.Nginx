@@ -3,7 +3,21 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: tirsvad/tirsvadcli_debian13_nginx:latest
+    image: tirsvad/tirsvadcli_debian13_nginx
     container_name: tirsvadcli_debian13_nginx
-    tty: true
-    stdin_open: true
+    # tty: true
+    # stdin_open: true
+    # Labels provide metadata for the image/container. These follow the OCI / Docker label conventions.
+    labels:
+      # Human friendly title for the image
+      org.opencontainers.image.title: "Tirsvad CLI Debian 13 Nginx"
+      # Short description of what this image provides
+      org.opencontainers.image.description: "Tirsvad CLI image based on Debian 13 with Nginx preconfigured"
+      # Image version
+      org.opencontainers.image.version: "1.1"
+      # License for the image contents
+      org.opencontainers.image.licenses: "AGPL-3.0"
+      # Project or repository URL
+      org.opencontainers.image.url: "https://github.com/Tirsvad/TirsvadCLI.Docker.Debian13.Nginx"
+      # Additional tags for the image (comma-separated)
+      org.opencontainers.image.tags: "1.1, latest"
