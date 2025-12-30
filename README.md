@@ -39,8 +39,7 @@ docker compose build --no-cache --progress=plain
 ```
 
 ## 🧱 Base image
-- `tirsvad/tirsvadcli_debian13_dotnet10:latest` - Debian 13 with .NET 10 SDK and runtime.
-- `nginx:latest` - official Nginx image.
+- `tirsvad/tirsvadcli_debian13_dotnet10:1.1` - Debian 13 with .NET 10 SDK and runtime.
 
 ## 📁 Files of interest
 - `Dockerfile` - instructions to build the image.
